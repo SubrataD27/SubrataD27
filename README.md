@@ -1,13 +1,12 @@
 # Hi, I'm Subrata Dhibar 👋
 
-**AI Engineer** at Grant Thornton Bharat | Building enterprise AI solutions for finance and operations  
-Based in **Bengaluru, India** | B.Tech Computer Science & AI/ML, GIET University 
+**AI Engineer** at Grant Thornton Bharat, **Bengaluru, India** | Building enterprise AI solutions for finance and operations
 
 ---
 
 ## 🎯 What projects I worked upon
 
-At Grant Thornton, I work on enterprise AI systems in the Digital Competency (dGTL) team:
+I worked upon on enterprise AI systems in the Digital Competency (dGTL) team:
 - **AI Finance Portal** – Invoice extraction pipelines and client-side reconciliation engines (React.js, Node.js)
 - **Agentic Workflows** – MCP-based AI agent pipelines for banking (Moneta) and infrastructure (Adani Ports) clients
 - **Analytics & Dashboards** – Production dashboards serving executive presentations
@@ -86,7 +85,6 @@ B2G2C healthcare ecosystem with multilingual AI diagnostics for rural India.
 - **LinkedIn:** [linkedin.com/in/subrata-dhibar](https://www.linkedin.com/in/subrata-dhibar)
 - **GitHub:** [github.com/SubrataD27](https://github.com/SubrataD27)
 - **Email:** dhibarsubrata18@gmail.com
-- **Phone:** +91-8116814546
 
 ---
 
