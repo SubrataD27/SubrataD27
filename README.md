@@ -195,10 +195,10 @@ MCP-based agent pipelines for banking and infrastructure clients, including Mone
 
 <div align="center">
 
-<!-- <img height="165" src="https://github-readme-stats.vercel.app/api?username=SubrataD27&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" /> -->
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=SubrataD27&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" /> 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SubrataD27&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=SubrataD27&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+<!-- <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=SubrataD27&theme=tokyonight&hide_border=true" alt="GitHub streak" /> -->
 
 </div>
 
